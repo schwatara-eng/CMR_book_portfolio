@@ -29,10 +29,10 @@
 
 ```
 첫 화면 → 01 대표 도서 → 02 AI 확장 역량 → 03 작업도서 전체목록 → 소개
-출간 그래프   다섯 묶음       웹서비스·온라인 전시   검색·필터·상세창        연락처·PDF
+출간 그래프   다섯 묶음       웹서비스·데이터 저널리즘   검색·필터·상세창        연락처·PDF
 ```
 
-<sub>기준일: 2026년 11월 22일 · `main` 브랜치.</sub>
+<sub>기준일: 2026년 11월 29일 · `main` 브랜치.</sub>
 
 <br>
 
@@ -93,7 +93,7 @@
 | 🎬 **PROMPT CRAFT** 프롬프트 크래프트 | AI 영상 콘텐츠의 기획·대본·생성 프롬프트 제작 과정 구조화 | [GitHub](https://github.com/schwatara-eng/prompt-craft_app) |
 | 🌙 **MOONLIGHT TAROT** 달빛 타로 | 카드 의미와 스프레드 정리, AI 해석의 어조 다듬기 | [서비스](https://moonlight-tarotapp.vercel.app/) |
 | **서울 교통안전 라이브** | 실시간 교통 지도와 고령 보행자 사고 데이터를 시각화한 데이터 저널리즘 팀 프로젝트 | [서비스](https://flask-production-343483a0.up.railway.app/) |
-| **drawing SOOBI** | 소수빈 팬인 친구에게 선물한 온라인 전시. 팬아트에 노래와 짧은 글을 엮어 갤러리로 구성 | [전시](https://drawing-soobi.beigemango7.chatgpt.site/) |
+| **서울 선거 라이브** | 서울시장 개표 흐름을 재현하고 기사 초안 작성·팩트체크를 시연한 데이터 저널리즘 팀 프로젝트 | [뉴스룸](https://team-election-newsroom-production.up.railway.app/) |
 
 <br>
 
