@@ -681,9 +681,14 @@ header .logo,.about h2{font-family:'Pretendard',Arial,'Malgun Gothic',sans-serif
     break-inside: avoid;
   }
 
+  /* PDF: 한 줄 4개, AI 확장 역량 섹션 전체를 한 쪽에 */
   #ai .ai-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px 18px;
+  }
+
+  #ai .ai-card {
+    break-inside: avoid;
   }
 
   #ai .ai-thumbnail img {
