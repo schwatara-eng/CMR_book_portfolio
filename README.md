@@ -32,7 +32,7 @@
 출간 그래프   다섯 묶음       웹서비스·데이터 저널리즘   검색·필터·상세창        연락처·PDF
 ```
 
-<sub>기준일: 2026년 11월 29일 · `main` 브랜치.</sub>
+<sub>기준일: 2026년 12월 2일 · `main` 브랜치.</sub>
 
 <br>
 
@@ -90,7 +90,7 @@
 | :--- | :--- | :--- |
 | 🎸 **TODAY’S ROCK** 오늘의 록 | 날씨·기분 기반 음악 큐레이션, 원고 검수·승인 과정 설계 | [서비스](https://todays-rock-app.vercel.app/) |
 | 🧘 **YOUR FLOW** 유어 플로우 | 요가 자세 정보 분류와 탐색, 루틴 구성 | [서비스](https://yoga-flow-app-sepia.vercel.app/index.html) |
-| 🎬 **PROMPT CRAFT** 프롬프트 크래프트 | AI 영상 콘텐츠의 기획·대본·생성 프롬프트 제작 과정 구조화 | [GitHub](https://github.com/schwatara-eng/prompt-craft_app) |
+| **낱권** | 키워드로 책을 생성하고, 분야별 판형으로 미리 보거나 PDF로 저장하는 AI 출판 웹앱 | [서비스](https://natkwonapp.vercel.app/) |
 | 🌙 **MOONLIGHT TAROT** 달빛 타로 | 카드 의미와 스프레드 정리, AI 해석의 어조 다듬기 | [서비스](https://moonlight-tarotapp.vercel.app/) |
 | **서울 교통안전 라이브** | 실시간 교통 지도와 고령 보행자 사고 데이터를 시각화한 데이터 저널리즘 팀 프로젝트 | [서비스](https://flask-production-343483a0.up.railway.app/) |
 | **서울 선거 라이브** | 서울시장 개표 흐름을 재현하고 기사 초안 작성·팩트체크를 시연한 데이터 저널리즘 팀 프로젝트 | [뉴스룸](https://team-election-newsroom-production.up.railway.app/) |
@@ -128,7 +128,7 @@
 
 **3.** **A4 · 가로**, 배경 그래픽 켜기, 머리글·바닥글 끄기를 확인하고 저장한다
 
-인쇄용 레이아웃은 3쪽에 AI 확장 역량 카드 6개를 3열 2행으로 배치하도록 설정했다.
+인쇄용 레이아웃은 3쪽에 AI 확장 역량 카드 6개를 4열 2행으로 배치하도록 설정했다.
 
 > 🔎 검색·필터를 건 상태에서는 화면에 보이는 항목만 인쇄된다. 전체 목록이 필요하면 먼저 초기화한다.
 >
